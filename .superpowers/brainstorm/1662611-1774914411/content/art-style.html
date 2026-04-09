@@ -1,0 +1,127 @@
+<h2>What art style for the space characters?</h2>
+<p class="subtitle">All assets are inline SVG or CSS — no external images. Pick the style that feels right for ages 3-8.</p>
+
+<div class="cards" style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 24px;">
+
+  <div class="card" data-choice="geometric" onclick="toggleSelect(this)">
+    <div class="card-image" style="background: linear-gradient(135deg, #1a1a2e, #16213e); min-height: 280px; display: flex; align-items: center; justify-content: center; padding: 20px;">
+      <!-- Geometric rocket -->
+      <svg width="140" height="200" viewBox="0 0 140 200">
+        <!-- Rocket body -->
+        <ellipse cx="70" cy="100" rx="30" ry="60" fill="#e74c3c" />
+        <!-- Nose cone -->
+        <polygon points="70,20 50,70 90,70" fill="#ff6b6b" />
+        <!-- Window -->
+        <circle cx="70" cy="85" r="14" fill="#1a1a2e" stroke="#48dbfb" stroke-width="3" />
+        <circle cx="70" cy="85" r="8" fill="#48dbfb" opacity="0.3" />
+        <!-- Fins -->
+        <polygon points="40,130 25,165 50,140" fill="#ff9f43" />
+        <polygon points="100,130 115,165 90,140" fill="#ff9f43" />
+        <!-- Flame -->
+        <ellipse cx="70" cy="168" rx="15" ry="20" fill="#ffd32a" />
+        <ellipse cx="70" cy="172" rx="10" ry="14" fill="#ff9f43" />
+        <ellipse cx="70" cy="175" rx="5" ry="8" fill="#ff6b6b" />
+        <!-- Stars around -->
+        <polygon points="20,30 22,36 28,36 23,40 25,46 20,42 15,46 17,40 12,36 18,36" fill="#ffd32a" />
+        <polygon points="120,50 121,53 124,53 122,55 123,58 120,56 117,58 118,55 116,53 119,53" fill="#ffd32a" />
+      </svg>
+    </div>
+    <div class="card-body">
+      <h3>Friendly Geometric</h3>
+      <p>Simple shapes — circles, triangles, ellipses. Bold colors, thick strokes. Easy to animate (scale, rotate, translate).</p>
+      <p style="color: #48dbfb; font-weight: 600;">⭐ Recommended — fastest to render, easiest to animate, most child-friendly</p>
+    </div>
+  </div>
+
+  <div class="card" data-choice="bubbly" onclick="toggleSelect(this)">
+    <div class="card-image" style="background: linear-gradient(135deg, #1a1a2e, #16213e); min-height: 280px; display: flex; align-items: center; justify-content: center; padding: 20px;">
+      <!-- Bubbly alien character -->
+      <svg width="140" height="200" viewBox="0 0 140 200">
+        <!-- Body blob -->
+        <path d="M70,180 C30,180 20,140 25,110 C30,80 45,60 70,55 C95,60 110,80 115,110 C120,140 110,180 70,180" fill="#6c5ce7" />
+        <!-- Face -->
+        <circle cx="55" cy="110" r="12" fill="white" />
+        <circle cx="85" cy="110" r="12" fill="white" />
+        <circle cx="58" cy="112" r="6" fill="#1a1a2e" />
+        <circle cx="88" cy="112" r="6" fill="#1a1a2e" />
+        <circle cx="60" cy="110" r="2" fill="white" />
+        <circle cx="90" cy="110" r="2" fill="white" />
+        <!-- Smile -->
+        <path d="M55,130 Q70,145 85,130" stroke="#1a1a2e" stroke-width="3" fill="none" stroke-linecap="round" />
+        <!-- Antennae -->
+        <path d="M55,70 Q45,40 35,35" stroke="#6c5ce7" stroke-width="4" fill="none" stroke-linecap="round" />
+        <circle cx="35" cy="35" r="6" fill="#fd79a8" />
+        <path d="M85,70 Q95,40 105,35" stroke="#6c5ce7" stroke-width="4" fill="none" stroke-linecap="round" />
+        <circle cx="105" cy="35" r="6" fill="#00cec9" />
+        <!-- Cheek blush -->
+        <ellipse cx="45" cy="125" rx="8" ry="5" fill="#fd79a8" opacity="0.4" />
+        <ellipse cx="95" cy="125" rx="8" ry="5" fill="#fd79a8" opacity="0.4" />
+      </svg>
+    </div>
+    <div class="card-body">
+      <h3>Bubbly Characters</h3>
+      <p>Soft blobby shapes with expressive faces, rosy cheeks, and wobbly animations. More personality, slightly more SVG complexity.</p>
+    </div>
+  </div>
+
+  <div class="card" data-choice="pixel" onclick="toggleSelect(this)">
+    <div class="card-image" style="background: linear-gradient(135deg, #1a1a2e, #16213e); min-height: 280px; display: flex; align-items: center; justify-content: center; padding: 20px;">
+      <!-- Pixel-style planet -->
+      <svg width="140" height="200" viewBox="0 0 140 200" shape-rendering="crispEdges">
+        <!-- Planet body (blocky circle approximation) -->
+        <rect x="50" y="50" width="10" height="10" fill="#e17055" />
+        <rect x="60" y="50" width="10" height="10" fill="#e17055" />
+        <rect x="70" y="50" width="10" height="10" fill="#e17055" />
+        <rect x="80" y="50" width="10" height="10" fill="#e17055" />
+        <rect x="40" y="60" width="10" height="10" fill="#e17055" />
+        <rect x="50" y="60" width="10" height="10" fill="#fab1a0" />
+        <rect x="60" y="60" width="10" height="10" fill="#fab1a0" />
+        <rect x="70" y="60" width="10" height="10" fill="#e17055" />
+        <rect x="80" y="60" width="10" height="10" fill="#e17055" />
+        <rect x="90" y="60" width="10" height="10" fill="#e17055" />
+        <rect x="40" y="70" width="10" height="10" fill="#fab1a0" />
+        <rect x="50" y="70" width="10" height="10" fill="#fab1a0" />
+        <rect x="60" y="70" width="10" height="10" fill="#fab1a0" />
+        <rect x="70" y="70" width="10" height="10" fill="#fab1a0" />
+        <rect x="80" y="70" width="10" height="10" fill="#e17055" />
+        <rect x="90" y="70" width="10" height="10" fill="#e17055" />
+        <rect x="40" y="80" width="10" height="10" fill="#e17055" />
+        <rect x="50" y="80" width="10" height="10" fill="#e17055" />
+        <rect x="60" y="80" width="10" height="10" fill="#e17055" />
+        <rect x="70" y="80" width="10" height="10" fill="#e17055" />
+        <rect x="80" y="80" width="10" height="10" fill="#fab1a0" />
+        <rect x="90" y="80" width="10" height="10" fill="#e17055" />
+        <rect x="40" y="90" width="10" height="10" fill="#e17055" />
+        <rect x="50" y="90" width="10" height="10" fill="#e17055" />
+        <rect x="60" y="90" width="10" height="10" fill="#e17055" />
+        <rect x="70" y="90" width="10" height="10" fill="#e17055" />
+        <rect x="80" y="90" width="10" height="10" fill="#e17055" />
+        <rect x="90" y="90" width="10" height="10" fill="#e17055" />
+        <rect x="50" y="100" width="10" height="10" fill="#e17055" />
+        <rect x="60" y="100" width="10" height="10" fill="#e17055" />
+        <rect x="70" y="100" width="10" height="10" fill="#e17055" />
+        <rect x="80" y="100" width="10" height="10" fill="#e17055" />
+        <!-- Ring -->
+        <rect x="20" y="75" width="10" height="5" fill="#ffeaa7" />
+        <rect x="30" y="75" width="10" height="5" fill="#ffeaa7" />
+        <rect x="100" y="75" width="10" height="5" fill="#ffeaa7" />
+        <rect x="110" y="75" width="10" height="5" fill="#ffeaa7" />
+        <!-- Pixel stars -->
+        <rect x="25" y="40" width="5" height="5" fill="#ffeaa7" />
+        <rect x="110" y="130" width="5" height="5" fill="#ffeaa7" />
+        <rect x="15" y="120" width="5" height="5" fill="#ffeaa7" />
+        <!-- Pixel face on planet -->
+        <rect x="55" y="70" width="5" height="5" fill="#1a1a2e" />
+        <rect x="75" y="70" width="5" height="5" fill="#1a1a2e" />
+        <rect x="60" y="85" width="5" height="5" fill="#1a1a2e" />
+        <rect x="65" y="85" width="5" height="5" fill="#1a1a2e" />
+        <rect x="70" y="85" width="5" height="5" fill="#1a1a2e" />
+      </svg>
+    </div>
+    <div class="card-body">
+      <h3>Retro Pixel</h3>
+      <p>Chunky pixel-art style with blocky shapes and a nostalgic feel. Fun but harder to make feel "soft" for very young kids.</p>
+    </div>
+  </div>
+
+</div>

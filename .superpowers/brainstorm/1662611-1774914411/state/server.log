@@ -1,0 +1,6 @@
+{"type":"server-started","port":59205,"host":"127.0.0.1","url_host":"localhost","url":"http://localhost:59205","screen_dir":"/home/kcabrams/git/cizzle-mouse-train/.superpowers/brainstorm/1662611-1774914411/content","state_dir":"/home/kcabrams/git/cizzle-mouse-train/.superpowers/brainstorm/1662611-1774914411/state"}
+{"type":"screen-added","file":"/home/kcabrams/git/cizzle-mouse-train/.superpowers/brainstorm/1662611-1774914411/content/theme-selection.html"}
+{"source":"user-event","type":"click","text":"🚀\n      \n      🪐\n      ⭐\n    \n    \n      Space Explorer\n      Characters: Rocket, alien, astronaut, robot\n      Click: Catch stars  |  Drag: Pilot rocket to planet  |  Scroll: Fly through galaxy layers\n      Vibe: Deep purples + bright accents, twinkling, whoosh sounds","choice":"space","id":null,"timestamp":1774914467933}
+{"type":"screen-added","file":"/home/kcabrams/git/cizzle-mouse-train/.superpowers/brainstorm/1662611-1774914411/content/art-style.html"}
+{"type":"screen-added","file":"/home/kcabrams/git/cizzle-mouse-train/.superpowers/brainstorm/1662611-1774914411/content/waiting.html"}
+{"type":"server-stopped","reason":"owner process exited"}

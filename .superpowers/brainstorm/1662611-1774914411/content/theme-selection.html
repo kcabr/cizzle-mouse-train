@@ -1,0 +1,96 @@
+<h2>Which theme world should we build?</h2>
+<p class="subtitle">The theme drives every interaction — characters, targets, animations, sounds, and narrative motivation. Pick the world that feels most engaging for a 3-8 year old.</p>
+
+<div class="cards" style="display: grid; grid-template-columns: 1fr 1fr; gap: 24px;">
+
+  <div class="card" data-choice="undersea" onclick="toggleSelect(this)">
+    <div class="card-image" style="background: linear-gradient(135deg, #0077b6, #00b4d8, #90e0ef); min-height: 200px; display: flex; align-items: center; justify-content: center; position: relative; overflow: hidden;">
+      <!-- Bubbles -->
+      <div style="position:absolute;width:30px;height:30px;border-radius:50%;border:2px solid rgba(255,255,255,0.5);top:20%;left:20%;animation:float 3s ease-in-out infinite"></div>
+      <div style="position:absolute;width:20px;height:20px;border-radius:50%;border:2px solid rgba(255,255,255,0.4);top:40%;left:70%;animation:float 3s ease-in-out 1s infinite"></div>
+      <div style="position:absolute;width:25px;height:25px;border-radius:50%;border:2px solid rgba(255,255,255,0.6);top:60%;left:45%;animation:float 3s ease-in-out 0.5s infinite"></div>
+      <!-- Fish -->
+      <div style="font-size:64px;z-index:1">🐠</div>
+      <!-- Coral -->
+      <div style="position:absolute;bottom:0;left:10%;font-size:32px">🪸</div>
+      <div style="position:absolute;bottom:0;right:15%;font-size:28px">🪸</div>
+      <!-- Treasure -->
+      <div style="position:absolute;bottom:5px;left:50%;transform:translateX(-50%);font-size:24px">🏴‍☠️</div>
+    </div>
+    <div class="card-body">
+      <h3>Undersea Adventure</h3>
+      <p><strong>Characters:</strong> Fish, octopus, seahorse, turtle</p>
+      <p><strong>Click:</strong> Pop bubbles &nbsp;|&nbsp; <strong>Drag:</strong> Feed the fish &nbsp;|&nbsp; <strong>Scroll:</strong> Dive deeper to find treasure</p>
+      <p><strong>Vibe:</strong> Calming blues + greens, gentle floating motion, bubbly sounds</p>
+      <p style="color: #0077b6; font-weight: 600; margin-top: 8px;">⭐ Recommended — natural metaphors for every skill, soothing palette</p>
+    </div>
+  </div>
+
+  <div class="card" data-choice="space" onclick="toggleSelect(this)">
+    <div class="card-image" style="background: linear-gradient(135deg, #1a1a2e, #16213e, #0f3460); min-height: 200px; display: flex; align-items: center; justify-content: center; position: relative; overflow: hidden;">
+      <!-- Stars -->
+      <div style="position:absolute;width:3px;height:3px;background:white;border-radius:50%;top:15%;left:25%"></div>
+      <div style="position:absolute;width:2px;height:2px;background:white;border-radius:50%;top:35%;left:65%"></div>
+      <div style="position:absolute;width:4px;height:4px;background:white;border-radius:50%;top:55%;left:80%"></div>
+      <div style="position:absolute;width:2px;height:2px;background:white;border-radius:50%;top:75%;left:15%"></div>
+      <div style="position:absolute;width:3px;height:3px;background:white;border-radius:50%;top:25%;left:90%"></div>
+      <!-- Rocket -->
+      <div style="font-size:64px;z-index:1">🚀</div>
+      <!-- Planets -->
+      <div style="position:absolute;top:15%;right:15%;font-size:32px">🪐</div>
+      <div style="position:absolute;bottom:15%;left:10%;font-size:24px">⭐</div>
+    </div>
+    <div class="card-body">
+      <h3>Space Explorer</h3>
+      <p><strong>Characters:</strong> Rocket, alien, astronaut, robot</p>
+      <p><strong>Click:</strong> Catch stars &nbsp;|&nbsp; <strong>Drag:</strong> Pilot rocket to planet &nbsp;|&nbsp; <strong>Scroll:</strong> Fly through galaxy layers</p>
+      <p><strong>Vibe:</strong> Deep purples + bright accents, twinkling, whoosh sounds</p>
+    </div>
+  </div>
+
+  <div class="card" data-choice="garden" onclick="toggleSelect(this)">
+    <div class="card-image" style="background: linear-gradient(135deg, #588157, #a7c957, #f2e8cf); min-height: 200px; display: flex; align-items: center; justify-content: center; position: relative; overflow: hidden;">
+      <!-- Flowers -->
+      <div style="position:absolute;bottom:0;left:15%;font-size:32px">🌻</div>
+      <div style="position:absolute;bottom:0;left:40%;font-size:28px">🌷</div>
+      <div style="position:absolute;bottom:0;right:20%;font-size:30px">🌸</div>
+      <!-- Butterfly -->
+      <div style="font-size:64px;z-index:1">🦋</div>
+      <!-- Ladybug -->
+      <div style="position:absolute;top:20%;right:20%;font-size:24px">🐞</div>
+    </div>
+    <div class="card-body">
+      <h3>Garden / Bug Life</h3>
+      <p><strong>Characters:</strong> Butterfly, ladybug, caterpillar, bee</p>
+      <p><strong>Click:</strong> Bloom flowers &nbsp;|&nbsp; <strong>Drag:</strong> Water the garden &nbsp;|&nbsp; <strong>Scroll:</strong> Explore underground burrows</p>
+      <p><strong>Vibe:</strong> Warm greens + yellows, gentle nature sounds, springtime feel</p>
+    </div>
+  </div>
+
+  <div class="card" data-choice="candy" onclick="toggleSelect(this)">
+    <div class="card-image" style="background: linear-gradient(135deg, #ff6b9d, #c06bff, #51c4ff); min-height: 200px; display: flex; align-items: center; justify-content: center; position: relative; overflow: hidden;">
+      <!-- Candy -->
+      <div style="position:absolute;top:15%;left:20%;font-size:28px">🍭</div>
+      <div style="position:absolute;top:25%;right:20%;font-size:24px">🍬</div>
+      <div style="position:absolute;bottom:20%;left:30%;font-size:20px">🧁</div>
+      <!-- Main -->
+      <div style="font-size:64px;z-index:1">🍩</div>
+      <!-- Sprinkles -->
+      <div style="position:absolute;bottom:10%;right:15%;font-size:24px">🎉</div>
+    </div>
+    <div class="card-body">
+      <h3>Candy Land</h3>
+      <p><strong>Characters:</strong> Gummy bear, lollipop friend, cupcake, candy cane</p>
+      <p><strong>Click:</strong> Pop gumdrops &nbsp;|&nbsp; <strong>Drag:</strong> Decorate treats &nbsp;|&nbsp; <strong>Scroll:</strong> Roll through candy conveyor</p>
+      <p><strong>Vibe:</strong> Bright pinks + purples, sugary sparkles, bouncy sounds</p>
+    </div>
+  </div>
+
+</div>
+
+<style>
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-15px); }
+}
+</style>
